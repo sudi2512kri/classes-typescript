@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "module": "esnext",
+    "jsx": "preserve",
+    "esModuleInterop": true,
+    "paths": {
+      "/*": ["./src/*", "./generated/*"],
+    //  "@person/*": ["./src/person/*", "./generated/person/*"]
+    },
+    "sourceMap": true,
+    "allowJs": true,
+    "lib": [
+      "ESNext",
+      "DOM"
+    ],
+    "target": "ESNext",
+    "rootDir": ".", // this is for imports
+    "rootDirs": ["src", "generated"], //this is for the build dist folder
+    "moduleResolution": "bundler",
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["jest"]
+  },
+}
